@@ -1,0 +1,26 @@
+{
+  "name": "lc-linguagem",
+  "displayName": "LC - linguagem de compras",
+  "description": "Destaque de sintaxe para a linguagem LC (Engenharia Gramatical)",
+  "version": "0.1.0",
+  "publisher": "sungo",
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "lc",
+        "aliases": ["LC", "lc"],
+        "extensions": [".lc"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "lc",
+        "scopeName": "source.lc",
+        "path": "./syntaxes/lc.tmLanguage.json"
+      }
+    ]
+  }
+}

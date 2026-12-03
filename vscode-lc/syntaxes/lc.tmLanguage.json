@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "LC",
+  "scopeName": "source.lc",
+  "patterns": [
+    { "include": "#comentario" },
+    { "include": "#texto" },
+    { "include": "#dinheiro" },
+    { "include": "#numero" },
+    { "include": "#dominio" },
+    { "include": "#controlo" },
+    { "include": "#declaracao" },
+    { "include": "#tipo" },
+    { "include": "#constante" },
+    { "include": "#operador-palavra" },
+    { "include": "#operador" }
+  ],
+  "repository": {
+    "comentario": {
+      "name": "comment.line.double-slash.lc",
+      "match": "//.*$"
+    },
+    "texto": {
+      "name": "string.quoted.double.lc",
+      "match": "\"[^\"\\n]*\""
+    },
+    "dinheiro": {
+      "name": "constant.numeric.money.lc",
+      "match": "\\b\\d+(\\.\\d+)?eur\\b"
+    },
+    "numero": {
+      "name": "constant.numeric.lc",
+      "match": "\\b\\d+\\b"
+    },
+    "dominio": {
+      "name": "keyword.other.domain.lc",
+      "match": "\\b(categoria|limite|item|qtd|preco|aviso)\\b"
+    },
+    "controlo": {
+      "name": "keyword.control.lc",
+      "match": "\\b(se|senao|enquanto|repetir|de|ate)\\b"
+    },
+    "declaracao": {
+      "name": "storage.type.lc",
+      "match": "\\b(var|const)\\b"
+    },
+    "tipo": {
+      "name": "support.type.lc",
+      "match": "\\b(int|dinheiro|bool)\\b"
+    },
+    "constante": {
+      "name": "constant.language.lc",
+      "match": "\\b(verdade|falso)\\b"
+    },
+    "operador-palavra": {
+      "name": "keyword.operator.word.lc",
+      "match": "\\b(e|ou|nao)\\b"
+    },
+    "operador": {
+      "name": "keyword.operator.lc",
+      "match": ">=|<=|==|!=|>|<|\\+|-|\\*|/|="
+    }
+  }
+}
