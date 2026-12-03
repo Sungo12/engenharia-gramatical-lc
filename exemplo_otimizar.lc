@@ -1,0 +1,24 @@
+// Programa com contas e codigo morto para mostrar o otimizador
+const teto : dinheiro = 100.00eur;
+
+categoria "Festa" limite 10.00eur + 5.00eur {
+    item "Bolo" qtd 2 + 1 preco 3.00eur;
+
+    se 1 > 2 {
+        aviso "isto nunca acontece";
+    }
+
+    se verdade {
+        item "Sumo" qtd 2 * 3 preco 0.50eur;
+    } senao {
+        aviso "nunca";
+    }
+
+    enquanto falso {
+        item "Fantasma" qtd 1 preco 1.00eur;
+    }
+
+    repetir i de 3 ate 1 {
+        aviso "nunca corre";
+    }
+}

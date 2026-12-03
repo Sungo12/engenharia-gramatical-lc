@@ -1,0 +1,23 @@
+// Compras do mes
+const teto : dinheiro = 100.00eur;
+var alertas : int = 0;
+
+categoria "Mercearia" limite 40.00eur {
+    var meta : dinheiro = 5.00eur;
+    item "Arroz" qtd 2 preco 1.20eur;
+    item "Leite" qtd 6 preco 0.85eur;
+
+    repetir i de 1 ate 3 {
+        item "Iogurte" qtd i preco 0.50eur;
+    }
+
+    se meta > 3.00eur {
+        aviso "Meta alta";
+    } senao {
+        alertas = alertas + 1;
+    }
+
+    categoria "Limpeza" limite 10.00eur {
+        item "Detergente" qtd 1 preco 2.50eur;
+    }
+}

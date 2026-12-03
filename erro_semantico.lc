@@ -1,0 +1,10 @@
+// Programa com um erro: usa uma variavel que nao existe
+var alertas : int = 0;
+
+categoria "Mercearia" limite 40.00eur {
+    item "Arroz" qtd 2 preco 1.20eur;
+
+    se total > 3 {
+        aviso "Muito caro";
+    }
+}

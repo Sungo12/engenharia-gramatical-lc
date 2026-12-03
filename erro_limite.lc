@@ -1,0 +1,4 @@
+// Programa valido, mas a categoria passa sempre o limite
+categoria "Festa" limite 5.00eur {
+    item "Bolo" qtd 3 preco 2.00eur;
+}
